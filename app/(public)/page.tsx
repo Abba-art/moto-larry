@@ -91,7 +91,7 @@ export default function Home() {
             <MapPin size={32} />
           </div>
           <h3 className="text-xl font-bold mb-3">Prix transparents</h3>
-          <p className="text-slate-500">Connaissez le prix estimé à l'avance avant même de valider votre commande. Pas de mauvaises surprises.</p>
+          <p className="text-slate-500">Connaissez le prix estimé à l&lsquo;avance avant même de valider votre commande. Pas de mauvaises surprises.</p>
         </motion.div>
       </motion.div>
 
